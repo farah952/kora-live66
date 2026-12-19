@@ -3,5 +3,6 @@
     {"id":"tun-1","league":"الدوري التونسي","status":"upcoming","kickoff":"2026-12-19T14:00:00Z","home":{"name":"الترجي التونسي","logo":""},"away":{"name":"الإفريقي","logo":""},"score":null,"channel":"الوطنية الرياضية","watchUrl":"#"},
     {"id":"arg-1","league":"كأس الأرجنتين","status":"upcoming","kickoff":"2026-12-19T23:00:00Z","home":{"name":"بوكا جونيورز","logo":""},"away":{"name":"ريفر بليت","logo":""},"score":null,"channel":"ESPN","watchUrl":"#"},
     {"id":"eng-3","league":"الدوري الإنجليزي الممتاز","status":"finished","kickoff":"2026-12-19T12:30:00Z","home":{"name":"أرسنال","logo":""},"away":{"name":"تشيلسي","logo":""},"score":{"home":2,"away":1},"channel":"beIN Sports 1","watchUrl":"#"}
+    {"id":"eng-3","league":"الدوري الإنجليزي الممتاز","status":"finished","kickoff":"2026-12-19T12:30:00Z","home":{"name":"أرسنال","logo":""},"away":{"name":"تشيلسي","logo":""},"score":{"home":2,"away":1},"channel":"beIN Sports 1","watchUrl":"#"}
   ]
 }
